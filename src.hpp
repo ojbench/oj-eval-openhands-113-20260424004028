@@ -2,6 +2,8 @@
 #ifndef SRC_HPP
 #define SRC_HPP
 
+// Final submission version
+
 #include <cstdio>
 #include <iostream>
 
